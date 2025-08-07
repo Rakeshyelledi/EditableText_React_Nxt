@@ -1,0 +1,91 @@
+.editable-text-container {
+  background-color: #ffffff;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+}
+
+.input-section,
+.display-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.text-input {
+  height: 40px;
+  width: 300px;
+  padding: 8px 12px;
+  border: 1px solid #cbd2d9;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: 'Roboto', sans-serif;
+  color: #323f4b;
+  outline: none;
+}
+
+.text-input:focus {
+  border-color: #d946ef;
+}
+
+.saved-text {
+  height: 40px;
+  width: 300px;
+  padding: 8px 12px;
+  margin: 0;
+  font-size: 14px;
+  font-family: 'Roboto', sans-serif;
+  color: #323f4b;
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.save-button,
+.edit-button {
+  height: 40px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: 'Roboto', sans-serif;
+  cursor: pointer;
+  outline: none;
+}
+
+.save-button {
+  background-color: #d946ef;
+  color: #ffffff;
+}
+
+.save-button:hover {
+  background-color: #c026d3;
+}
+
+.edit-button {
+  background-color: #d946ef;
+  color: #ffffff;
+}
+
+.edit-button:hover {
+  background-color: #c026d3;
+}
+
+/* Responsive Design */
+@media (max-width: 767px) {
+  .input-section,
+  .display-section {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .text-input,
+  .saved-text {
+    width: 250px;
+  }
+}
